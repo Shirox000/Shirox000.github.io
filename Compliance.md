@@ -38,3 +38,8 @@
 บริษัทปฏิบัติตามมาตรฐาน ISO/IEC 27001 เพื่อจัดการและรักษาความปลอดภัยของข้อมูล
 
 
+# แหล่งอ้างอิง
+
+[trainingcamp](https://trainingcamp.com/glossary/compliance/?utm_source=chatgpt.com)
+[ISC2](https://www.isc2.org/Certifications/CISSP/CISSP-Student-Glossary#c)
+
