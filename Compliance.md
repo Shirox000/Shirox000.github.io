@@ -1,3 +1,5 @@
 [Achitphon](Profild.md)
 
-# Compliance
+# Compliance 
+
+[นิยามตาม] (https://trainingcamp.com/glossary/policy/)
