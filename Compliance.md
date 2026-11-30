@@ -2,4 +2,4 @@
 
 # Compliance 
 
-[นิยามตาม] (https://trainingcamp.com/glossary/policy/)
+[นิยามตาม](https://trainingcamp.com/glossary/policy/)
